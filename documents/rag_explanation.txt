@@ -1,0 +1,23 @@
+RAG stands for Retrieval-Augmented Generation. It is a technique that combines information retrieval with large language models to generate more accurate and contextual answers.
+
+How RAG works:
+1. User asks a question
+2. The system searches a database for relevant documents
+3. The documents are retrieved and added to the prompt
+4. The LLM generates an answer based on the retrieved context
+
+Benefits of RAG:
+- Reduces hallucinations (AI making up false information)
+- Keeps answers up-to-date without retraining the model
+- Provides verifiable sources for answers
+- Works with company-specific or private data
+
+RAG is used in chatbots, customer support, research assistants, and document analysis tools.
+
+For example, the RAG system you're using now:
+- Ingests documents from the /documents folder
+- Converts them to vector embeddings using sentence-transformers
+- Stores them in ChromaDB vector database
+- Searches for relevant chunks when you ask a question
+- Uses Groq LLM to generate a context-aware answer
+- Returns the answer with source attribution

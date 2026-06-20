@@ -1,0 +1,25 @@
+Acme Corp Holiday Calendar 2025
+
+The company observes the following gazetted holidays:
+
+January 26 - Republic Day
+February 19 - Chhatrapati Shivaji Maharaj Jayanti
+March 14 - Holi
+March 31 - Eid-ul-Fitr
+April 10 - Good Friday
+April 14 - Ambedkar Jayanti
+May 1 - Maharashtra Day
+June 7 - Buddha Purnima
+August 15 - Independence Day
+August 27 - Ganesh Chaturthi
+October 2 - Gandhi Jayanti
+October 22 - Dussehra
+November 9 - Diwali
+November 12 - Eid-ul-Adha (Bakri Eid)
+December 25 - Christmas
+
+Additionally, employees are entitled to:
+- 2 optional holidays per year (choose from a list)
+- 1 floating holiday (work any day, take any other day off)
+
+All holidays are subject to state/local government notifications.

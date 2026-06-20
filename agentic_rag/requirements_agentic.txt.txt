@@ -1,0 +1,51 @@
+# Agentic RAG - New dependencies
+langchain==0.1.0
+langgraph==0.0.20
+langchain-community==0.1.0
+langchain-openai==0.0.5
+tavily-python==0.3.0
+faiss-cpu==1.7.4
+rank-bm25==0.2.2
+enterprise-rag-patterns==0.20.0
+transformers[torch,sentencepiece]
+sentence-transformers>=3.0.0
+pillow
+pytesseract
+
+# Existing dependencies (from your project)
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+psycopg2-binary
+pgvector
+sentence-transformers==2.2.2
+chromadb==0.4.22
+langchain==0.1.0
+langchain-community==0.1.0
+openai==1.6.1
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+pdfplumber
+python-docx
+pandas
+openpyxl
+Pillow
+pytesseract
+reportlab
+groq
+
+# Agentic RAG dependencies
+langgraph==0.0.20
+langchain-openai==0.0.5
+tavily-python==0.3.0
+faiss-cpu==1.7.4
+rank-bm25==0.2.2
+enterprise-rag-patterns==0.20.0
+transformers[torch,sentencepiece]
+google-generativeai==0.5.0
+
+# Optional but recommended
+chardet  # Better file encoding detection
+httpx
+aiohttp
+redis  # For caching

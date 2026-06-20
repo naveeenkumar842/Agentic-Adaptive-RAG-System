@@ -1,0 +1,406 @@
+# ========================================
+# WINDOWS-SPECIFIC
+# ========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ========================================
+# PYTHON - CORE
+# ========================================
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# Virtual environments
+rag_env
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+ENV.bak/
+virtualenv/
+.virtualenv/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+*.cover
+*.py,cover
+nosetests.xml
+coverage.xml
+*/.hypothesis/
+.coveragerc
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+static/
+staticfiles/
+mediafiles/
+*.mo
+*.pot
+migrations/
+celerybeat-schedule
+celerybeat.pid
+
+# Flask
+instance/
+.webassets-cache
+flask_session/
+
+# FastAPI
+*.openapi.json
+*.openapi.yaml
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================================
+# REACTJS / NODE.JS
+# ========================================
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+
+# React build
+/build
+/dist
+/build-static
+*.chunk.js
+*.chunk.css
+*.js.map
+*.css.map
+*.d.ts
+*.d.ts.map
+
+# Yarn / NPM
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.npm
+.yarn/
+.pnpm-store/
+
+# React environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.production
+.env.test
+
+# ========================================
+# POSTGRESQL
+# ========================================
+
+*.sql
+*.psql
+*.backup
+*.dump
+*.pgdump
+*.sql.gz
+*.sql.zip
+pgdata/
+postgres_data/
+postgresql/
+data/
+pg_log/
+pg_xlog/
+pg_wal/
+pg_stat/
+pg_stat_tmp/
+pg_subtrans/
+pg_tblspc/
+pg_twophase/
+pg_multixact/
+pg_notify/
+pg_serial/
+pg_snapshots/
+pg_replslot/
+pg_logical/
+postmaster.pid
+postmaster.opts
+*.conf.local
+
+# ========================================
+# MONGODB
+# ========================================
+
+*.mongodb
+*.bson
+*.json.gz
+dump/
+mongodb/
+mongo_data/
+data/db/
+mongod.log
+mongodb.log
+*.lock
+mongod.lock
+mongodb.pid
+*.wt
+*.wt.wt
+*.wiredtiger
+*.mongo
+*.mongodb
+.compass/
+
+# ========================================
+# NESTED GIT REPOS (YOUR SPECIFIC ISSUE)
+# ========================================
+
+# Explicitly ignore nested repositories
+task_manager/frontend/.git/
+task_manager/frontend/.gitignore
+frontend/.git/
+frontend/.gitignore
+
+# ========================================
+# IDEs & EDITORS (Windows)
+# ========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+*.vsix
+.vscode-test/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.cache
+*.pidb
+*.webinfo
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+
+# Vim
+*.swp
+*.swo
+*.un~
+*.netrwhist
+
+# ========================================
+# LOGS & TEMPORARY
+# ========================================
+
+logs/
+*.log
+log/
+debug.log
+error.log
+access.log
+app.log
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+*.cached
+*.swp
+*.swo
+*.~*
+*~
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.patch
+*.pid
+*.pid.lock
+
+# ========================================
+# ENVIRONMENT & SECRETS
+# ========================================
+
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development
+.env.test
+*.secret
+*.pem
+*.key
+*.crt
+*.csr
+*.cer
+*.der
+*.p12
+*.pfx
+secrets/
+credentials/
+keys/
+certs/
+
+# ========================================
+# DOCKER
+# ========================================
+
+Dockerfile.*
+*.dockerignore
+.dockerignore
+docker-compose.override.yml
+docker-compose.override.yaml
+docker-compose.local.yml
+docker-compose.local.yaml
+volumes/
+docker-volumes/
+.docker-volumes/
+
+# ========================================
+# DEPENDENCIES & BUILD
+# ========================================
+
+vendor/
+bower_components/
+packages/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.tgz
+*.bz2
+*.gz
+*.iso
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+
+# ========================================
+# TESTING
+# ========================================
+
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+*.cover
+*.py,cover
+.jest-cache/
+test-results/
+.nyc_output/
+.nosetests/
+nosetests.xml
+unittest.xml
+
+# ========================================
+# MISC
+# ========================================
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Git
+*.orig
+*.rej
+*.patch
+.gitattributes
+.gitmodules
+.gitkeep
+
+# Markdown/LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.synctex.gz
+*.synctex
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints

@@ -1,0 +1,5 @@
+Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design.
+
+A web framework is a software framework designed to support the development of web applications. It provides tools for handling HTTP requests, routing URLs, interacting with databases, and rendering templates.
+
+Django follows the Model-View-Template (MVT) architectural pattern. It includes an Object-Relational Mapping (ORM) system for database operations, an automatic admin interface, and robust security features.

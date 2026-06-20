@@ -1,0 +1,26 @@
+Leave Policy at Acme Corp
+
+Employees are entitled to 15 days of paid leave per year. This includes:
+
+1. Casual Leave (CL): 7 days per year
+   - Can be used for personal work, emergencies, or short breaks
+   - Must be approved by your reporting manager
+   - Can be taken in half-day or full-day increments
+
+2. Sick Leave (SL): 8 days per year
+   - Can be used for illness, medical appointments, or family medical emergencies
+   - Medical certificate required for leaves exceeding 3 consecutive days
+   - Intimate your manager and HR at the earliest
+
+3. Privilege Leave (PL): 15 days per year
+   - Planned leaves for holidays, vacations, or personal reasons
+   - Must be applied at least 15 days in advance
+   - Can be carried forward to next year (max 30 days)
+
+Unused leave balance will be encashed at the end of the financial year at the employee's daily wage rate.
+
+To apply for leave:
+1. Login to the employee portal (https://portal.acmecorp.com)
+2. Navigate to "Leave Management"
+3. Fill in the leave dates and type
+4. Submit for manager approval
