@@ -1,0 +1,5 @@
+Django is a high-level Python web framework for rapid development.
+FastAPI is a modern web framework for building APIs with Python.
+Hyderabad is the capital of Telangana, India.
+PostgreSQL is a powerful open-source relational database.
+Docker containers package software for consistent deployment.

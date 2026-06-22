@@ -1,0 +1,9 @@
+langchain==0.3.17
+langchain-openai==0.3.12
+langchain-community==0.3.17
+langgraph==0.2.72
+tavily-python==0.3.0
+chromadb==0.4.22
+sentence-transformers==2.2.2
+python-dotenv==1.0.0
+openai
